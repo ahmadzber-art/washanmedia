@@ -1,0 +1,826 @@
+<!DOCTYPE html>
+
+<html lang="ku" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Washan Media - لینکەکانم</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: #0a0a0a;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            direction: rtl;
+            position: relative;
+            overflow-x: hidden;
+        }
+        body::before {
+            content: '';
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(45deg, #00c8ff, #667eea, #764ba2, #00c8ff);
+            background-size: 400% 400%;
+            animation: gradientShift 15s ease infinite;
+            opacity: 0.15;
+            z-index: 0;
+        }
+        @keyframes gradientShift {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
+        .particle {
+            position: fixed;
+            width: 4px;
+            height: 4px;
+            background: rgba(0, 200, 255, 0.5);
+            border-radius: 50%;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .container {
+            max-width: 480px;
+            width: 100%;
+            background: rgba(20, 20, 20, 0.8);
+            backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 30px;
+            padding: 40px 30px;
+            box-shadow: 0 25px 80px rgba(0, 200, 255, 0.2);
+            text-align: center;
+            animation: containerFadeIn 1s ease;
+            position: relative;
+            z-index: 1;
+        }
+        @keyframes containerFadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(50px) scale(0.95);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+        .profile {
+            margin-bottom: 35px;
+            position: relative;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .profile::before {
+            content: '';
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 160px;
+            height: 160px;
+            background: conic-gradient(from 0deg, #00c8ff, #667eea, #764ba2, #00c8ff);
+            border-radius: 50%;
+            animation: rotate 4s linear infinite;
+            opacity: 0.6;
+            filter: blur(10px);
+        }
+        @keyframes rotate {
+            from { transform: translate(-50%, -50%) rotate(0deg); }
+            to { transform: translate(-50%, -50%) rotate(360deg); }
+        }
+        .profile-image {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            margin: 0 auto 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+            position: relative;
+            z-index: 2;
+            animation: float 3s ease-in-out infinite;
+        }
+        .logo-circle {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            background: linear-gradient(145deg, #4a3a32, #2d231d);
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-direction: column;
+            border: 4px solid transparent;
+            background-clip: padding-box;
+            overflow: visible;
+            box-shadow: 
+                0 8px 32px rgba(0, 0, 0, 0.5),
+                0 0 0 1px rgba(0, 200, 255, 0.2),
+                inset 0 1px 0 rgba(255, 255, 255, 0.1),
+                inset 0 -1px 0 rgba(0, 0, 0, 0.5);
+        }
+        .logo-circle::before {
+            content: '';
+            position: absolute;
+            inset: -8px;
+            border-radius: 50%;
+            background: conic-gradient(
+                from 0deg,
+                #00c8ff 0deg,
+                #5a67d8 72deg,
+                #764ba2 144deg,
+                #bc4ba2 216deg,
+                #00c8ff 288deg,
+                #00c8ff 360deg
+            );
+            filter: blur(20px);
+            opacity: 0.6;
+            z-index: -1;
+            animation: rotateGlow 8s linear infinite;
+        }
+
+```
+    @keyframes rotateGlow {
+        from { transform: rotate(0deg); }
+        to { transform: rotate(360deg); }
+    }
+    
+    .logo-w {
+        font-size: 70px;
+        font-weight: 900;
+        background: linear-gradient(135deg, #00e5ff 0%, #00c8ff 50%, #0096ff 100%);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+        font-family: 'Arial Black', 'Arial', sans-serif;
+        position: relative;
+        line-height: 1;
+        filter: drop-shadow(0 5px 15px rgba(0, 200, 255, 0.6))
+                drop-shadow(0 0 30px rgba(0, 200, 255, 0.5));
+        animation: logoPulse 3s ease-in-out infinite;
+    }
+    
+    .logo-subtitle {
+        font-size: 11px;
+        color: #ffffff;
+        font-weight: 500;
+        letter-spacing: 1px;
+        opacity: 0.95;
+        margin-top: 8px;
+        text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
+        font-family: 'Segoe UI', Arial, sans-serif;
+    }
+    
+    @keyframes logoPulse {
+        0%, 100% {
+            filter: drop-shadow(0 5px 15px rgba(0, 200, 255, 0.6))
+                    drop-shadow(0 0 30px rgba(0, 200, 255, 0.5));
+            transform: scale(1);
+        }
+        50% {
+            filter: drop-shadow(0 7px 20px rgba(0, 200, 255, 0.8))
+                    drop-shadow(0 0 40px rgba(0, 200, 255, 0.7));
+            transform: scale(1.03);
+        }
+    }
+    
+    @keyframes float {
+        0%, 100% { transform: translateY(0px); }
+        50% { transform: translateY(-10px); }
+    }
+    h1 {
+        color: #ffffff;
+        font-size: 32px;
+        margin-bottom: 8px;
+        font-weight: 700;
+        text-shadow: 0 0 20px rgba(0, 200, 255, 0.5);
+        animation: titleGlow 2s ease-in-out infinite;
+    }
+    @keyframes titleGlow {
+        0%, 100% { text-shadow: 0 0 20px rgba(0, 200, 255, 0.5); }
+        50% { text-shadow: 0 0 30px rgba(0, 200, 255, 0.8); }
+    }
+    .subtitle {
+        color: #00c8ff;
+        font-size: 16px;
+        margin-bottom: 25px;
+        font-weight: 500;
+        opacity: 0.9;
+    }
+    .warning-box {
+        background: linear-gradient(135deg, rgba(245, 158, 11, 0.15) 0%, rgba(251, 191, 36, 0.15) 100%);
+        border: 1px solid rgba(245, 158, 11, 0.3);
+        border-right: 3px solid #f59e0b;
+        padding: 15px;
+        border-radius: 15px;
+        margin-bottom: 30px;
+        color: #fbbf24;
+        font-size: 13px;
+        font-weight: 600;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        backdrop-filter: blur(10px);
+        animation: warningPulse 3s ease-in-out infinite;
+    }
+    @keyframes warningPulse {
+        0%, 100% { box-shadow: 0 0 10px rgba(245, 158, 11, 0.2); }
+        50% { box-shadow: 0 0 20px rgba(245, 158, 11, 0.4); }
+    }
+    .warning-box i {
+        font-size: 18px;
+        color: #fbbf24;
+        animation: shieldPulse 2s ease-in-out infinite;
+    }
+    @keyframes shieldPulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.1); }
+    }
+    .links {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+    }
+    .link-button {
+        background: rgba(30, 30, 30, 0.6);
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        border-radius: 18px;
+        padding: 20px;
+        text-decoration: none;
+        display: flex;
+        align-items: center;
+        gap: 15px;
+        transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+        position: relative;
+        overflow: hidden;
+        backdrop-filter: blur(10px);
+    }
+    .link-button::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: -100%;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(90deg, transparent, rgba(0, 200, 255, 0.2), transparent);
+        transition: right 0.6s;
+    }
+    .link-button:hover::before {
+        right: 100%;
+    }
+    .link-button::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        right: 0;
+        width: 0;
+        height: 100%;
+        background: linear-gradient(135deg, rgba(0, 200, 255, 0.1) 0%, rgba(102, 126, 234, 0.1) 100%);
+        transition: width 0.4s ease;
+        z-index: 0;
+    }
+    .link-button:hover {
+        border-color: #00c8ff;
+        transform: translateX(5px) scale(1.02);
+        box-shadow: 0 15px 40px rgba(0, 200, 255, 0.3);
+    }
+    .link-button:hover::after {
+        width: 100%;
+    }
+    .link-icon {
+        width: 55px;
+        height: 55px;
+        border-radius: 15px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-size: 26px;
+        color: white;
+        flex-shrink: 0;
+        position: relative;
+        z-index: 1;
+        transition: all 0.4s ease;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.3);
+    }
+    .link-button:hover .link-icon {
+        transform: scale(1.15) rotate(-5deg);
+        box-shadow: 0 12px 30px rgba(0, 200, 255, 0.4);
+    }
+    .link-text {
+        flex: 1;
+        text-align: right;
+        position: relative;
+        z-index: 1;
+    }
+    .link-title {
+        font-size: 17px;
+        font-weight: 700;
+        color: #ffffff;
+        margin-bottom: 4px;
+        transition: all 0.3s ease;
+    }
+    .link-button:hover .link-title {
+        color: #00c8ff;
+        text-shadow: 0 0 10px rgba(0, 200, 255, 0.5);
+    }
+    .link-subtitle {
+        font-size: 13px;
+        color: #a0a0a0;
+        font-weight: 500;
+        transition: color 0.3s ease;
+    }
+    .link-button:hover .link-subtitle {
+        color: #c0c0c0;
+    }
+    .link-arrow {
+        font-size: 20px;
+        color: #666;
+        position: relative;
+        z-index: 1;
+        transition: all 0.4s ease;
+    }
+    .link-button:hover .link-arrow {
+        color: #00c8ff;
+        transform: translateX(-8px);
+        filter: drop-shadow(0 0 5px rgba(0, 200, 255, 0.8));
+    }
+    .instagram { 
+        background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%);
+        box-shadow: 0 8px 20px rgba(240, 148, 51, 0.4);
+    }
+    .facebook { 
+        background: #1877f2;
+        box-shadow: 0 8px 20px rgba(24, 119, 242, 0.4);
+    }
+    .tiktok { 
+        background: linear-gradient(135deg, #00f2ea 0%, #ff0050 100%);
+        box-shadow: 0 8px 20px rgba(0, 242, 234, 0.4);
+    }
+    .whatsapp { 
+        background: #25D366;
+        box-shadow: 0 8px 20px rgba(37, 211, 102, 0.4);
+    }
+    .youtube { 
+        background: #FF0000;
+        box-shadow: 0 8px 20px rgba(255, 0, 0, 0.4);
+    }
+    .link-button:hover .instagram {
+        box-shadow: 0 12px 30px rgba(240, 148, 51, 0.6);
+    }
+    .link-button:hover .facebook {
+        box-shadow: 0 12px 30px rgba(24, 119, 242, 0.6);
+    }
+    .link-button:hover .tiktok {
+        box-shadow: 0 12px 30px rgba(0, 242, 234, 0.6);
+    }
+    .link-button:hover .whatsapp {
+        box-shadow: 0 12px 30px rgba(37, 211, 102, 0.6);
+    }
+    .link-button:hover .youtube {
+        box-shadow: 0 12px 30px rgba(255, 0, 0, 0.6);
+    }
+    @media (max-width: 480px) {
+        .container {
+            padding: 30px 20px;
+        }
+        h1 {
+            font-size: 28px;
+        }
+        .profile-image {
+            width: 120px;
+            height: 120px;
+        }
+        .logo-circle {
+            width: 120px;
+            height: 120px;
+        }
+        .logo-w {
+            font-size: 60px;
+        }
+        .link-button {
+            padding: 16px;
+        }
+        .link-icon {
+            width: 50px;
+            height: 50px;
+            font-size: 22px;
+        }
+    }
+    .link-button {
+        animation: linkSlideIn 0.6s ease forwards;
+        opacity: 0;
+    }
+    .link-button:nth-child(1) { animation-delay: 0.2s; }
+    .link-button:nth-child(2) { animation-delay: 0.3s; }
+    .link-button:nth-child(3) { animation-delay: 0.4s; }
+    .link-button:nth-child(4) { animation-delay: 0.5s; }
+    .link-button:nth-child(5) { animation-delay: 0.6s; }
+    @keyframes linkSlideIn {
+        from {
+            opacity: 0;
+            transform: translateX(-50px);
+        }
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+    @keyframes floatParticle {
+        0% {
+            transform: translateY(0) translateX(0);
+            opacity: 0;
+        }
+        10% {
+            opacity: 1;
+        }
+        90% {
+            opacity: 1;
+        }
+        100% {
+            transform: translateY(-100vh) translateX(50px);
+            opacity: 0;
+        }
+    }
+    
+    /* Info Button */
+    .info-button {
+        position: fixed;
+        top: 20px;
+        left: 20px;
+        width: 50px;
+        height: 50px;
+        background: linear-gradient(135deg, #00c8ff, #667eea);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
+        box-shadow: 0 5px 20px rgba(0, 200, 255, 0.4);
+        transition: all 0.3s ease;
+        z-index: 1000;
+        border: 2px solid rgba(255, 255, 255, 0.2);
+        animation: infoPulse 2s ease-in-out infinite;
+    }
+    
+    .info-button:hover {
+        transform: scale(1.1);
+        box-shadow: 0 8px 30px rgba(0, 200, 255, 0.6);
+    }
+    
+    .info-button i {
+        font-size: 24px;
+        color: white;
+    }
+    
+    @keyframes infoPulse {
+        0%, 100% {
+            box-shadow: 0 5px 20px rgba(0, 200, 255, 0.4);
+        }
+        50% {
+            box-shadow: 0 8px 30px rgba(0, 200, 255, 0.6);
+        }
+    }
+    
+    /* Modal Styles */
+    .modal {
+        display: none;
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: rgba(0, 0, 0, 0.85);
+        backdrop-filter: blur(10px);
+        z-index: 2000;
+        justify-content: center;
+        align-items: center;
+        animation: modalFadeIn 0.3s ease;
+    }
+    
+    .modal.active {
+        display: flex;
+    }
+    
+    @keyframes modalFadeIn {
+        from {
+            opacity: 0;
+        }
+        to {
+            opacity: 1;
+        }
+    }
+    
+    .modal-content {
+        background: linear-gradient(145deg, #1a1a1a, #0f0f0f);
+        border-radius: 25px;
+        padding: 40px 35px;
+        max-width: 600px;
+        width: 90%;
+        max-height: 80vh;
+        overflow-y: auto;
+        position: relative;
+        border: 1px solid rgba(0, 200, 255, 0.3);
+        box-shadow: 0 20px 60px rgba(0, 200, 255, 0.3);
+        animation: modalSlideIn 0.4s ease;
+    }
+    
+    @keyframes modalSlideIn {
+        from {
+            transform: translateY(-50px) scale(0.9);
+            opacity: 0;
+        }
+        to {
+            transform: translateY(0) scale(1);
+            opacity: 1;
+        }
+    }
+    
+    .modal-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 25px;
+        padding-bottom: 20px;
+        border-bottom: 2px solid rgba(0, 200, 255, 0.2);
+    }
+    
+    .modal-title {
+        font-size: 28px;
+        font-weight: 700;
+        background: linear-gradient(135deg, #00c8ff, #667eea);
+        -webkit-background-clip: text;
+        -webkit-text-fill-color: transparent;
+        background-clip: text;
+    }
+    
+    .close-button {
+        width: 40px;
+        height: 40px;
+        background: rgba(255, 255, 255, 0.1);
+        border: none;
+        border-radius: 50%;
+        cursor: pointer;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: all 0.3s ease;
+    }
+    
+    .close-button:hover {
+        background: rgba(255, 0, 0, 0.2);
+        transform: rotate(90deg);
+    }
+    
+    .close-button i {
+        font-size: 20px;
+        color: white;
+    }
+    
+    .modal-body {
+        color: #e0e0e0;
+        line-height: 1.8;
+    }
+    
+    .modal-body h3 {
+        color: #00c8ff;
+        font-size: 20px;
+        margin-top: 25px;
+        margin-bottom: 15px;
+        font-weight: 600;
+    }
+    
+    .modal-body h3:first-child {
+        margin-top: 0;
+    }
+    
+    .modal-body p {
+        margin-bottom: 15px;
+        font-size: 15px;
+    }
+    
+    .modal-body ul {
+        list-style: none;
+        padding: 0;
+        margin: 15px 0;
+    }
+    
+    .modal-body ul li {
+        padding: 10px 0;
+        padding-right: 25px;
+        position: relative;
+        font-size: 15px;
+    }
+    
+    .modal-body ul li::before {
+        content: "✓";
+        position: absolute;
+        right: 0;
+        color: #00c8ff;
+        font-weight: bold;
+        font-size: 18px;
+    }
+    
+    .modal-content::-webkit-scrollbar {
+        width: 8px;
+    }
+    
+    .modal-content::-webkit-scrollbar-track {
+        background: rgba(255, 255, 255, 0.1);
+        border-radius: 10px;
+    }
+    
+    .modal-content::-webkit-scrollbar-thumb {
+        background: linear-gradient(135deg, #00c8ff, #667eea);
+        border-radius: 10px;
+    }
+    
+    @media (max-width: 480px) {
+        .info-button {
+            width: 45px;
+            height: 45px;
+            top: 15px;
+            left: 15px;
+        }
+        
+        .info-button i {
+            font-size: 20px;
+        }
+        
+        .modal-content {
+            padding: 30px 25px;
+        }
+        
+        .modal-title {
+            font-size: 24px;
+        }
+    }
+</style>
+```
+
+</head>
+<body>
+    <!-- Info Button -->
+    <div class="info-button" onclick="openModal()">
+        <i class="fas fa-info"></i>
+    </div>
+
+```
+<!-- Modal -->
+<div class="modal" id="infoModal" onclick="closeModal(event)">
+    <div class="modal-content" onclick="event.stopPropagation()">
+        <div class="modal-header">
+            <h2 class="modal-title">دەربارەی وەشان میدیا</h2>
+            <button class="close-button" onclick="closeModal()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="modal-body">
+            <h3>دەربارەی وەشان میدیا</h3>
+            <p>وەشان میدیا لە 6-ی تشرینی دووەم 2023 دامەزراوە، دروستکار و بەڕێوەبەری ئەم میدیایە سەنگەر میران بەگە.</p>
+            
+            <p>ئەم میدیایە وەک کەناڵێکی نا فەرمی کار دەکات، بەڵام کەناڵی تەلەفزیۆنی نییە، مایکرۆفۆن و کارمەندی هەیە، بەڵام لە جیاتی کەناڵی تەلەفزیۆنی، پەڕەیەکی گەورەی فەرمی لە تەواوی تۆڕە کۆمەڵایەتیەکان هەیە و چالاکیەکانی لەوێ بڵاو دەکاتەوە.</p>
+            
+            <h3>ئەندامانی تیم</h3>
+            <ul>
+                <li>ئامینە کاوە: بەشی دەنگ و خوێندنەوە</li>
+                <li>لینا تاهیر: هەواڵساز</li>
+                <li>ئەژیر موحسین: مۆنتاژ کار و پەیامنێر</li>
+                <li>سەرۆک پشتیوان: پەیامنێر</li>
+                <li>شەرمین ڕەواندزی: پێشکەشکەر</li>
+                <li>خەلیل مهاجیر: پەیامنێر</li>
+                <li>ئارام عیماد: پەیامنێر</li>
+            </ul>
+            
+            <h3>نموونەی کارەکانمان</h3>
+            <p>لە بواری هونەریدا چەندین کارمان ئەنجام داوە، پیشاندانی هێزی گەنجان و کار و داهێنانەکانیان و ناساندنیان، کۆبوونەوە لەگەڵ شاعیران، دیوانەی دکتۆران و کەسایەتیە ناسراوەکان، کارکردن بۆ کوردستانێکی باشتر و پێشکەوتوو تر و بەرەوپێشچوونی گەنج و تاکی کۆمەڵگای کوردی.</p>
+            
+            <p style="margin-top: 25px; text-align: center; font-size: 18px; color: #00c8ff; font-weight: 600;">وەشان میدیا وەشانێکی نوێ.....</p>
+        </div>
+    </div>
+</div>
+
+<script>
+    function openModal() {
+        document.getElementById('infoModal').classList.add('active');
+    }
+    
+    function closeModal(event) {
+        if (!event || event.target.id === 'infoModal') {
+            document.getElementById('infoModal').classList.remove('active');
+        }
+    }
+    
+    // Close modal with Escape key
+    document.addEventListener('keydown', function(event) {
+        if (event.key === 'Escape') {
+            closeModal();
+        }
+    });
+</script>
+
+<script>
+    for(let i = 0; i < 30; i++) {
+        let particle = document.createElement('div');
+        particle.className = 'particle';
+        particle.style.left = Math.random() * 100 + '%';
+        particle.style.top = Math.random() * 100 + '%';
+        particle.style.animation = `floatParticle ${5 + Math.random() * 10}s linear infinite`;
+        particle.style.animationDelay = Math.random() * 5 + 's';
+        document.body.appendChild(particle);
+    }
+</script>
+<div class="container">
+    <div class="profile">
+        <div class="profile-image">
+            <div class="logo-circle">
+                <div class="logo-w">W</div>
+                <div class="logo-subtitle">washan media</div>
+            </div>
+        </div>
+        <h1>Washan Media</h1>
+        <p class="subtitle">تۆری وەشان میدیا</p>
+    </div>
+    <div class="warning-box">
+        <i class="fas fa-shield-alt"></i>
+        <span>وەشان میدیا تەنها لەم ئەپانە بەرپرسە</span>
+    </div>
+    <div class="links">
+        <a href="https://www.tiktok.com/@washanmedia?_r=1&_t=ZS-93wNcIWb4Yj" class="link-button" target="_blank">
+            <div class="link-icon tiktok">
+                <i class="fab fa-tiktok"></i>
+            </div>
+            <div class="link-text">
+                <div class="link-title">TikTok</div>
+                <div class="link-subtitle">@washanmedia</div>
+            </div>
+            <div class="link-arrow">
+                <i class="fas fa-arrow-left"></i>
+            </div>
+        </a>
+        <a href="https://www.facebook.com/share/18dSJLZmDo/?mibextid=wwXIfr" class="link-button" target="_blank">
+            <div class="link-icon facebook">
+                <i class="fab fa-facebook-f"></i>
+            </div>
+            <div class="link-text">
+                <div class="link-title">Facebook</div>
+                <div class="link-subtitle">پەیجی فەیسبووک</div>
+            </div>
+            <div class="link-arrow">
+                <i class="fas fa-arrow-left"></i>
+            </div>
+        </a>
+        <a href="https://www.instagram.com/washan_media?igsh=MWpya2lsZnZlaTAyZQ==" class="link-button" target="_blank">
+            <div class="link-icon instagram">
+                <i class="fab fa-instagram"></i>
+            </div>
+            <div class="link-text">
+                <div class="link-title">Instagram</div>
+                <div class="link-subtitle">@washan_media</div>
+            </div>
+            <div class="link-arrow">
+                <i class="fas fa-arrow-left"></i>
+            </div>
+        </a>
+        <a href="https://wa.me/9647515372521" class="link-button" target="_blank">
+            <div class="link-icon whatsapp">
+                <i class="fab fa-whatsapp"></i>
+            </div>
+            <div class="link-text">
+                <div class="link-title">WhatsApp</div>
+                <div class="link-subtitle">پەیوەندی ڕاستەوخۆ</div>
+            </div>
+            <div class="link-arrow">
+                <i class="fas fa-arrow-left"></i>
+            </div>
+        </a>
+        <a href="https://youtube.com/@washanmedia1?si=D2eXu2u0W8LBPJI2" class="link-button" target="_blank">
+            <div class="link-icon youtube">
+                <i class="fab fa-youtube"></i>
+            </div>
+            <div class="link-text">
+                <div class="link-title">YouTube</div>
+                <div class="link-subtitle">@washanmedia1</div>
+            </div>
+            <div class="link-arrow">
+                <i class="fas fa-arrow-left"></i>
+            </div>
+        </a>
+    </div>
+</div>
+```
+
+</body>
+</html>
